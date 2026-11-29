@@ -234,46 +234,46 @@ const studentsData = {
 // Database of Teachers mapping section -> array of teachers
 const facultyData = {
   "A": [
-    { name: "Mashia Hossain", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Barnali Sarker Shoumita", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Barnali Sarker Shoumita", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Business Administration" }
+    { name: "Mashia Hossain", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Barnali Sarker Shoumita", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Barnali Sarker Shoumita", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "B": [
-    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Software Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Business Administration" }
+    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "C": [
-    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Software Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Business Administration" }
+    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "D": [
-    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Software Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Business Administration" }
+    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Department of Business Administration" }
   ],
   "E": [
-    { name: "Md. Imam Mahdi", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Electrical and Electronic Engineering" },
-    { name: "Khalid Bin Selim", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Khalid Bin Selim", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Business Administration" }
+    { name: "Md. Imam Mahdi", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Electrical and Electronic Engineering" },
+    { name: "Khalid Bin Selim", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Khalid Bin Selim", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Department of Business Administration" }
   ],
   "F": [
-    { name: "Md. Imam Mahdi", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Electrical and Electronic Engineering" },
-    { name: "Khalid Bin Selim", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Khalid Bin Selim", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Computer Science & Engineering" },
-    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Business Administration" }
+    { name: "Md. Imam Mahdi", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Electrical and Electronic Engineering" },
+    { name: "Khalid Bin Selim", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Khalid Bin Selim", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
+    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Department of Business Administration" }
   ],
   "G": [
-    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Software Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Computer Science & Engineering" },
-    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Business Administration" }
+    { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
+    { name: "Dr. Md. Razaul Haque", course: "Business Communication", code: "GED 431", desig: "Assistant Professor", dept: "Department of Business Administration" }
   ]
 };
 
