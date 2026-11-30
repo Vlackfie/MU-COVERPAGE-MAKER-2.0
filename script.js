@@ -237,19 +237,19 @@ const facultyData = {
     { name: "Mashia Hossain", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
     { name: "Barnali Sarker Shoumita", course: "Operating System", code: "CSE 321", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
     { name: "Barnali Sarker Shoumita", course: "Operating System Lab", code: "CSE 322", desig: "Teaching Assistant", dept: "Department of Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
+    { name: "Mst. Khadija Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "B": [
     { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
     { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
     { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
+    { name: "Mst. Khadija Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "C": [
     { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
     { name: "Samia Rahman Rima", course: "Operating System", code: "CSE 321", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
     { name: "Samia Rahman Rima", course: "Operating System Lab", code: "CSE 322", desig: "Lecturer", dept: "Department of Computer Science & Engineering" },
-    { name: "Khadia Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
+    { name: "Mst. Khadija Akter", course: "Business Communication", code: "GED 431", desig: "Lecturer", dept: "Department of Business Administration" }
   ],
   "D": [
     { name: "Wadia Iqbal Chowdhury", course: "Communication Engineering", code: "CSE 215", desig: "Lecturer", dept: "Department of Software Engineering" },
